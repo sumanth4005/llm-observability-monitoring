@@ -1,0 +1,98 @@
+[
+ {
+  "message": "I want a refund for my headphones",
+  "intent": "refund"
+ },
+ {
+  "message": "How do I get my money back?",
+  "intent": "refund"
+ },
+ {
+  "message": "My refund hasn't arrived",
+  "intent": "refund"
+ },
+ {
+  "message": "Can I return this jacket for a refund?",
+  "intent": "refund"
+ },
+ {
+  "message": "My order is late",
+  "intent": "shipping"
+ },
+ {
+  "message": "When will my package arrive? shipping is slow",
+  "intent": "shipping"
+ },
+ {
+  "message": "What are your shipping options?",
+  "intent": "shipping"
+ },
+ {
+  "message": "Delivery is taking forever, my order is late",
+  "intent": "shipping"
+ },
+ {
+  "message": "I forgot my password",
+  "intent": "password"
+ },
+ {
+  "message": "I can't log in to my account",
+  "intent": "password"
+ },
+ {
+  "message": "Password reset link doesn't work",
+  "intent": "password"
+ },
+ {
+  "message": "How do I change my password?",
+  "intent": "password"
+ },
+ {
+  "message": "How do I cancel my subscription?",
+  "intent": "cancel"
+ },
+ {
+  "message": "Please cancel my plan",
+  "intent": "cancel"
+ },
+ {
+  "message": "Will I lose access if I cancel?",
+  "intent": "cancel"
+ },
+ {
+  "message": "Cancel subscription now",
+  "intent": "cancel"
+ },
+ {
+  "message": "The vase arrived damaged",
+  "intent": "damaged"
+ },
+ {
+  "message": "My phone case is cracked",
+  "intent": "damaged"
+ },
+ {
+  "message": "Item came broken",
+  "intent": "damaged"
+ },
+ {
+  "message": "The lamp arrived damaged",
+  "intent": "damaged"
+ },
+ {
+  "message": "Do you have gift cards?",
+  "intent": null
+ },
+ {
+  "message": "Can I talk to the manager?",
+  "intent": null
+ },
+ {
+  "message": "Your app is great!",
+  "intent": null
+ },
+ {
+  "message": "Do you ship to Canada?",
+  "intent": null
+ }
+]
